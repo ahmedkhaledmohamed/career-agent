@@ -1,0 +1,32 @@
+{
+  "name": "career-agent",
+  "version": "1.0.0",
+  "description": "AI career agent for Claude Code — profile, resume, job matching, and auto-apply",
+  "bin": {
+    "career-agent": "./install.js"
+  },
+  "keywords": [
+    "career",
+    "resume",
+    "job-search",
+    "claude-code",
+    "ai-agent",
+    "ats",
+    "job-matching",
+    "cover-letter"
+  ],
+  "author": "Ahmed Khaled Mohamed <ahmed.khaled.a.mohamed@gmail.com>",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/ahmedkhaledmohamed/career-agent"
+  },
+  "homepage": "https://github.com/ahmedkhaledmohamed/career-agent#readme",
+  "files": [
+    "install.js",
+    "skills/",
+    "templates/",
+    "lib/",
+    "README.md"
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "$schema": "Career Agent Profile Schema",
+  "personal": {
+    "first_name": "",
+    "last_name": "",
+    "email": "",
+    "phone": "",
+    "pronouns": "",
+    "location_city": "",
+    "location_state": "",
+    "location_country": "",
+    "current_company": "",
+    "current_title": ""
+  },
+  "links": {
+    "linkedin_url": "",
+    "github_url": "",
+    "portfolio_url": "",
+    "personal_website": ""
+  },
+  "work_authorization": {
+    "status": "",
+    "visa_sponsorship_needed": false,
+    "citizenship": ""
+  },
+  "job_preferences": {
+    "desired_salary_min": null,
+    "desired_salary_max": null,
+    "salary_currency": "USD",
+    "notice_period": "",
+    "earliest_start_date": "",
+    "willing_to_relocate": false,
+    "preferred_locations": "",
+    "target_roles": [],
+    "target_companies": []
+  },
+  "education": [
+    {
+      "university": "",
+      "degree": "",
+      "field_of_study": "",
+      "graduation_year": null
+    }
+  ],
+  "professional": {
+    "years_of_experience": null,
+    "highest_education": "",
+    "skills": [],
+    "summary": ""
+  },
+  "demographics": {
+    "gender": "Decline to self-identify",
+    "race_ethnicity": "Decline to self-identify",
+    "veteran_status": "I am not a protected veteran",
+    "disability_status": "Prefer not to say"
+  },
+  "materials": {
+    "pm_resume_md": "",
+    "em_resume_md": "",
+    "default_cover_letter": "",
+    "how_did_you_hear": "Company website"
+  },
+  "answers": {}
+}
